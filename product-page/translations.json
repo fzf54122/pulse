@@ -13,7 +13,30 @@
         "查看指标趋势、平均值与峰值",
         "优先验证 Linux；macOS 和 Windows 尚未验证"
       ],
-      "commandLabel": "安装 Rust 与 README 所列系统依赖，进入仓库根目录后运行"
+      "commandLabel": "安装 Rust 与 README 所列系统依赖，进入仓库根目录后运行",
+      "operations": [
+        {
+          "id": "overview",
+          "title": "查看本机资源",
+          "body": "在图形桌面启动 Pulse，通过概览查看 CPU、内存、网络和存储容量。",
+          "code": "cargo run --release --locked",
+          "note": "所有指标仅在本机读取。存储容量不代表磁盘 I/O；GPU 与温度尚未实现。 · This is a documented example, not live page output. / 此处为文档示例，不是页面实时输出。"
+        },
+        {
+          "id": "processes",
+          "title": "查看进程详情",
+          "body": "进入进程页，按名称、CPU 或内存排序，点击行查看详情，使用分页浏览列表。",
+          "code": "Processes → sort column → process row\n进程 → 排序列 → 进程行",
+          "note": "Escape 关闭详情。Pulse 只读进程信息，不结束系统进程。 · This is a documented example, not live page output. / 此处为文档示例，不是页面实时输出。"
+        },
+        {
+          "id": "history",
+          "title": "查看真实时间趋势",
+          "body": "点击资源卡片进入历史，再选择指标与时间范围。",
+          "code": "Overview → resource card → history\nSpace: pause / resume sampling",
+          "note": "历史最多保留本次运行中的 300 个采样点。暂停区间保留断线，平均值和峰值来自实际采样。 · This is a documented example, not live page output. / 此处为文档示例，不是页面实时输出。"
+        }
+      ]
     },
     "en": {
       "name": "Pulse",
@@ -25,7 +48,30 @@
         "Metric trends with averages and peaks",
         "Linux is the verified priority; macOS and Windows are unverified"
       ],
-      "commandLabel": "Install Rust and the documented system dependencies, then run at the repository root in a graphical desktop session"
+      "commandLabel": "Install Rust and the documented system dependencies, then run at the repository root in a graphical desktop session",
+      "operations": [
+        {
+          "id": "overview",
+          "title": "Read local resource usage",
+          "body": "Launch Pulse on a graphical desktop and open Overview for CPU, memory, network, and storage capacity.",
+          "code": "cargo run --release --locked",
+          "note": "All metrics stay on the local machine. Storage capacity is not disk I/O throughput; GPU and temperature metrics are not implemented. · This is a documented example, not live page output. / 此处为文档示例，不是页面实时输出。"
+        },
+        {
+          "id": "processes",
+          "title": "Inspect a process",
+          "body": "Choose Processes, sort by name, CPU, or memory, and click a row for details. Page through the list when needed.",
+          "code": "Processes → sort column → process row\n进程 → 排序列 → 进程行",
+          "note": "Escape closes details. Pulse reads process information; it does not terminate system processes. · This is a documented example, not live page output. / 此处为文档示例，不是页面实时输出。"
+        },
+        {
+          "id": "history",
+          "title": "Follow trends without inventing samples",
+          "body": "Click a resource card to open its history, then choose a metric and time range.",
+          "code": "Overview → resource card → history\nSpace: pause / resume sampling",
+          "note": "History keeps up to 300 samples in memory for this run. Paused intervals remain gaps; average and peak reflect actual samples. · This is a documented example, not live page output. / 此处为文档示例，不是页面实时输出。"
+        }
+      ]
     },
     "command": "cargo run --release --locked",
     "docs": "https://github.com/fzf54122/pulse-monitor/blob/main/README.md",
