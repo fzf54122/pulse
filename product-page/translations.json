@@ -6,7 +6,7 @@
     "zh": {
       "name": "Pulse",
       "kind": "原生系统资源监控器",
-      "summary": "从资源趋势里，看清系统忙碌的缘由。",
+      "summary": "看清负载，掌握趋势。",
       "description": "Pulse 用原生界面汇集 CPU、内存、网络、存储空间、进程及其变化趋势，不使用 WebView。指标只在本机读取和展示；监控历史保存在内存中，不写入磁盘。",
       "features": [
         "概览、进程列表、资源历史与设置",
@@ -41,7 +41,7 @@
     "en": {
       "name": "Pulse",
       "kind": "Native system resource monitor",
-      "summary": "Spot the resource trends behind a busy system.",
+      "summary": "See load. Follow trends.",
       "description": "Pulse puts CPU, memory, network, storage capacity, processes, and their trends in one native interface—without a WebView. Metrics are read and shown on-device; monitoring history is kept in memory, not written to disk.",
       "features": [
         "Overview, process list, resource history, and settings",

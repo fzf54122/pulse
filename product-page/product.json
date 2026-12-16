@@ -5,7 +5,7 @@
   "legacySlug": "resource-pulse",
   "legacyHash": "resource-pulse",
   "kind": "System monitor",
-  "summary": "Spot the resource trends behind a busy system.",
+  "summary": "See load. Follow trends.",
   "description": "Pulse puts CPU, memory, network, storage capacity, processes, and their trends in one native interface—without a WebView. Metrics are read and shown on-device; monitoring history is kept in memory, not written to disk.",
   "color": "#8be0d2",
   "screen": "pulse",
@@ -22,7 +22,7 @@
   "zh": {
     "name": "Pulse",
     "kind": "原生系统资源监控器",
-    "summary": "看见系统的节奏。",
+    "summary": "看清负载，掌握趋势。",
     "description": "以原生界面展示 CPU、内存、网络、存储空间、进程与时间趋势，不使用 WebView。指标只在本机读取和展示，监控历史不写入磁盘。",
     "features": [
       "概览、进程列表、资源历史与设置",
@@ -34,7 +34,7 @@
   "en": {
     "name": "Pulse",
     "kind": "Native system resource monitor",
-    "summary": "See the rhythm of your system.",
+    "summary": "See load. Follow trends.",
     "description": "A native interface for CPU, memory, network, storage capacity, processes, and time-based trends, without a WebView. Metrics stay on-device and monitoring history is not written to disk.",
     "features": [
       "Overview, process list, resource history, and settings",
@@ -52,7 +52,7 @@
     "zh": {
       "name": "Pulse",
       "kind": "原生系统资源监控器",
-      "summary": "看见系统的节奏。",
+      "summary": "看清负载，掌握趋势。",
       "description": "以原生界面展示 CPU、内存、网络、存储空间、进程与时间趋势，不使用 WebView。指标只在本机读取和展示，监控历史不写入磁盘。",
       "features": [
         "概览、进程列表、资源历史与设置",
@@ -64,7 +64,7 @@
     "en": {
       "name": "Pulse",
       "kind": "Native system resource monitor",
-      "summary": "See the rhythm of your system.",
+      "summary": "See load. Follow trends.",
       "description": "A native interface for CPU, memory, network, storage capacity, processes, and time-based trends, without a WebView. Metrics stay on-device and monitoring history is not written to disk.",
       "features": [
         "Overview, process list, resource history, and settings",
