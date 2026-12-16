@@ -1,0 +1,39 @@
+{
+  "pulse-monitor": {
+    "slug": "pulse-monitor",
+    "repo": "pulse-monitor",
+    "defaultLanguage": "zh",
+    "zh": {
+      "name": "Pulse",
+      "kind": "原生系统资源监控器",
+      "summary": "看见系统的节奏。",
+      "description": "以原生界面展示 CPU、内存、网络、存储空间、进程与时间趋势，不使用 WebView。指标只在本机读取和展示，监控历史不写入磁盘。",
+      "features": [
+        "概览、进程列表、资源历史与设置",
+        "查看指标趋势、平均值与峰值",
+        "优先验证 Linux；macOS 和 Windows 尚未验证"
+      ],
+      "commandLabel": "准备 Rust、README 中的系统依赖和图形桌面后，在仓库根目录运行"
+    },
+    "en": {
+      "name": "Pulse",
+      "kind": "Native system resource monitor",
+      "summary": "See the rhythm of your system.",
+      "description": "A native interface for CPU, memory, network, storage capacity, processes, and time-based trends, without a WebView. Metrics stay on-device and monitoring history is not written to disk.",
+      "features": [
+        "Overview, process list, resource history, and settings",
+        "Metric trends with averages and peaks",
+        "Linux is the verified priority; macOS and Windows are unverified"
+      ],
+      "commandLabel": "Prepare Rust, the documented system dependencies, and a graphical desktop, then run at the repository root"
+    },
+    "command": "cargo run --release --locked",
+    "docs": "https://github.com/fzf54122/pulse-monitor/blob/main/README.md",
+    "release": "https://github.com/fzf54122/pulse-monitor/releases/tag/v0.1.1",
+    "preserve": [
+      "resource-pulse",
+      "pulse-ui",
+      "io.github.fzf.Pulse"
+    ]
+  }
+}

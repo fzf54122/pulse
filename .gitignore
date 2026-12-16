@@ -92,3 +92,4 @@ $RECYCLE.BIN/
 /.agents/*
 !/.agents/loop.yaml
 /.zed/
+/product-page/dist/
