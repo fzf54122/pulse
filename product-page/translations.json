@@ -2,7 +2,7 @@
   "pulse-monitor": {
     "slug": "pulse-monitor",
     "repo": "pulse-monitor",
-    "defaultLanguage": "zh",
+    "defaultLanguage": "en",
     "zh": {
       "name": "Pulse",
       "kind": "原生系统资源监控器",
