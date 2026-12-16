@@ -4,7 +4,7 @@
 
 一个浅色、轻量的原生资源监控器。以紧凑的指标、时间趋势与进程表格展示设备状态，不使用 WebView。
 
-[下载 Linux 安装包](https://github.com/fzf54122/resource-pulse/releases/latest) · [更新记录](CHANGELOG.md) · [Apache-2.0](LICENSE)
+[下载 Linux 安装包](https://github.com/fzf54122/pulse-monitor/releases/latest) · [更新记录](CHANGELOG.md) · [Apache-2.0](LICENSE)
 
 Pulse 使用 Zed 的 **GPUI** 绘制界面，用独立线程采集系统指标。没有 WebView，不依赖本机 Zed 安装，也不需要相邻的源码或缓存目录。
 
@@ -97,7 +97,7 @@ GPUI 也包含 macOS / Windows 后端；本项目优先验证 Linux。macOS 需�
 pulse-ui = { path = "../resource-pulse/crates/pulse-ui" }
 
 # Git 依赖，固定实际发布版本：
-# pulse-ui = { git = "https://github.com/fzf54122/resource-pulse.git", tag = "v0.1.1" }
+# pulse-ui = { git = "https://github.com/fzf54122/pulse-monitor.git", tag = "v0.1.1" }
 ```
 
 在视图中组合组件：
