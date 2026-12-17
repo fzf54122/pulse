@@ -8,7 +8,7 @@ name = "pulse-ui"
 version = "0.1.0"
 edition = "2024"
 license = "Apache-2.0"
-repository = "https://github.com/fzf54122/pulse-monitor"
+repository = "https://github.com/fzf54122/pulse"
 description = "Reusable light-themed GPUI building blocks"
 publish = false
 
