@@ -1,40 +1,40 @@
 {
-  "pulse-monitor": {
-    "slug": "pulse-monitor",
-    "repo": "pulse-monitor",
+  "pulse": {
+    "slug": "pulse",
+    "repo": "pulse",
     "defaultLanguage": "en",
     "zh": {
       "name": "Pulse",
       "kind": "原生系统资源监控器",
       "summary": "看清负载，掌握趋势。",
-      "description": "Pulse 用原生界面汇集 CPU、内存、网络、存储空间、进程及其变化趋势，不使用 WebView。指标只在本机读取和展示；监控历史保存在内存中，不写入磁盘。",
+      "description": "把 CPU、内存、网络、存储空间与进程放在一个原生界面里。Pulse 用时间趋势、平均值与峰值帮助你看清设备状态，指标只在本机读取和展示。",
       "features": [
         "概览、进程列表、资源历史与设置",
-        "查看指标趋势、平均值与峰值",
-        "优先验证 Linux；macOS 和 Windows 尚未验证"
+        "按名称、CPU 或内存排序，点击查看进程详情",
+        "暂停与恢复采样；最多保留本次运行的 300 个历史点"
       ],
-      "commandLabel": "安装 Rust 与 README 所列系统依赖，进入仓库根目录后运行",
+      "commandLabel": "准备好 Rust、系统构建依赖与图形桌面后，从源码启动",
       "operations": [
         {
           "id": "overview",
           "title": "查看本机资源",
           "body": "在图形桌面启动 Pulse，通过概览查看 CPU、内存、网络和存储容量。",
           "code": "cargo run --release --locked",
-          "note": "所有指标仅在本机读取。存储容量不代表磁盘 I/O；GPU 与温度尚未实现。 · This is a documented example, not live page output. / 此处为文档示例，不是页面实时输出。"
+          "note": "在仓库根目录运行。存储卡片显示容量而非磁盘读写速度；GPU 与温度指标尚未提供。"
         },
         {
           "id": "processes",
           "title": "查看进程详情",
-          "body": "进入进程页，按名称、CPU 或内存排序，点击行查看详情，使用分页浏览列表。",
-          "code": "Processes → sort column → process row\n进程 → 排序列 → 进程行",
-          "note": "Escape 关闭详情。Pulse 只读进程信息，不结束系统进程。 · This is a documented example, not live page output. / 此处为文档示例，不是页面实时输出。"
+          "body": "按名称、CPU 或内存排序，点击进程行查看详情，用分页浏览更多进程。",
+          "code": "进程 → 排序列 → 进程行",
+          "note": "Escape 关闭详情。Pulse 只读进程信息，不结束系统进程。"
         },
         {
           "id": "history",
-          "title": "查看真实时间趋势",
-          "body": "点击资源卡片进入历史，再选择指标与时间范围。",
-          "code": "Overview → resource card → history\nSpace: pause / resume sampling",
-          "note": "历史最多保留本次运行中的 300 个采样点。暂停区间保留断线，平均值和峰值来自实际采样。 · This is a documented example, not live page output. / 此处为文档示例，不是页面实时输出。"
+          "title": "回看资源变化",
+          "body": "点击资源卡片打开对应历史，切换指标与时间范围，查看平均值与峰值。",
+          "code": "概览 → 资源卡片 → 历史\n空格：暂停或继续采样",
+          "note": "历史最多保留本次运行的 300 个采样点，不写入磁盘。暂停区间显示为缺口，统计值来自实际采样。"
         }
       ]
     },
@@ -42,44 +42,59 @@
       "name": "Pulse",
       "kind": "Native system resource monitor",
       "summary": "See load. Follow trends.",
-      "description": "Pulse puts CPU, memory, network, storage capacity, processes, and their trends in one native interface—without a WebView. Metrics are read and shown on-device; monitoring history is kept in memory, not written to disk.",
+      "description": "Bring CPU, memory, network, storage capacity, and processes into one native view. Follow time-based trends, averages, and peaks to understand your machine, with metrics read and displayed only on-device.",
       "features": [
         "Overview, process list, resource history, and settings",
-        "Metric trends with averages and peaks",
-        "Linux is the verified priority; macOS and Windows are unverified"
+        "Sort by name, CPU, or memory and inspect process details",
+        "Pause sampling; keep up to 300 history points for this run"
       ],
-      "commandLabel": "Install Rust and the documented system dependencies, then run at the repository root in a graphical desktop session",
+      "commandLabel": "Prepare Rust, system build dependencies, and a graphical desktop, then launch from source",
       "operations": [
         {
           "id": "overview",
           "title": "Read local resource usage",
           "body": "Launch Pulse on a graphical desktop and open Overview for CPU, memory, network, and storage capacity.",
           "code": "cargo run --release --locked",
-          "note": "All metrics stay on the local machine. Storage capacity is not disk I/O throughput; GPU and temperature metrics are not implemented. · This is a documented example, not live page output. / 此处为文档示例，不是页面实时输出。"
+          "note": "Run at the repository root. Storage cards show capacity, not disk I/O throughput; GPU and temperature metrics are not available."
         },
         {
           "id": "processes",
           "title": "Inspect a process",
-          "body": "Choose Processes, sort by name, CPU, or memory, and click a row for details. Page through the list when needed.",
-          "code": "Processes → sort column → process row\n进程 → 排序列 → 进程行",
-          "note": "Escape closes details. Pulse reads process information; it does not terminate system processes. · This is a documented example, not live page output. / 此处为文档示例，不是页面实时输出。"
+          "body": "Sort by name, CPU, or memory, click a row for details, and page through the list to see more processes.",
+          "code": "Processes → sort column → process row",
+          "note": "Escape closes details. Pulse reads process information; it does not terminate system processes."
         },
         {
           "id": "history",
-          "title": "Follow trends without inventing samples",
-          "body": "Click a resource card to open its history, then choose a metric and time range.",
+          "title": "Follow resource trends",
+          "body": "Click a resource card to open its history. Choose a metric and time range to see averages and peaks.",
           "code": "Overview → resource card → history\nSpace: pause / resume sampling",
-          "note": "History keeps up to 300 samples in memory for this run. Paused intervals remain gaps; average and peak reflect actual samples. · This is a documented example, not live page output. / 此处为文档示例，不是页面实时输出。"
+          "note": "History keeps up to 300 samples for this run and is not saved to disk. Paused intervals remain gaps; statistics reflect actual samples."
         }
       ]
     },
-    "command": "cargo run --release --locked",
-    "docs": "https://github.com/fzf54122/pulse-monitor/blob/main/README.md",
-    "release": "https://github.com/fzf54122/pulse-monitor/releases/tag/v0.1.1",
+    "command": "git clone https://github.com/fzf54122/pulse.git\ncd pulse\ncargo run --release --locked",
+    "setupMethods": [
+      {
+        "id": "source",
+        "label": {
+          "zh": "从源码启动",
+          "en": "Run from source"
+        },
+        "code": "git clone https://github.com/fzf54122/pulse.git\ncd pulse\ncargo run --release --locked",
+        "hint": {
+          "zh": "先安装 Rust/rustup 与 README 列出的系统构建依赖。仓库固定 Rust 1.98.1，首次构建需联网。Linux 运行需要 X11 或 Wayland 会话和兼容的 Vulkan 驱动；macOS 与 Windows 尚未验证。",
+          "en": "Install Rust/rustup and the system build dependencies in the README first. The repository pins Rust 1.98.1; the first build needs internet access. Linux requires X11 or Wayland and a compatible Vulkan driver. macOS and Windows are unverified."
+        }
+      }
+    ],
+    "docs": "https://github.com/fzf54122/pulse/blob/main/README.md",
+    "release": "https://github.com/fzf54122/pulse/releases/tag/v0.1.1",
     "preserve": [
       "resource-pulse",
       "pulse-ui",
       "io.github.fzf.Pulse"
-    ]
+    ],
+    "license": "https://github.com/fzf54122/pulse/blob/main/LICENSE"
   }
 }
